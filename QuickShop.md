@@ -4,7 +4,7 @@ It's really simple and intuitive to use, I'm sure you'll pick it up within secon
 
 To use an existing shop: Right-Click the Sign.
 
-To create a new shop: Sneak and Right-Click a chest with whatever you're selling in your hand.
+To create a new shop: Sneak and Right-Click a chest with whatever you're selling in your hand. This needs to be in a town and in the shop type plot. If you have a chunk you want to convert into a shop do `/plot set shop`.
 
 To edit a shop: Sneak and Right-Click one of your shops.
 
