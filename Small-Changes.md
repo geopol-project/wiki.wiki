@@ -9,6 +9,7 @@ Shift and break a tree with an iron axe or above. This takes up a *lot* of durab
 - `/town deposit all` or `/nation deposit all` allows you to deposit all the gold in your inventory.
 
 ## Custom Crafting
+![image](https://user-images.githubusercontent.com/70385526/171087601-fcc9569f-8a09-4ae3-a254-d3bceabe8625.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-33-1564244654.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-22-1564244651.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-11-1564244648.png)
