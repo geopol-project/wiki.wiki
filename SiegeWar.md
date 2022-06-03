@@ -11,7 +11,7 @@ A Liberation Siege occurs when a nation attacks a town occupied by another natio
 If a nation defeats a town that it does not own, it will be able to annex the town. The town will be prevented from leaving the nation and revolting for a week.
 
 ### Revolt Siege
-A Revlot Siege occurs when a town revolts against its occupier. This happens when a town wants to free itself from occupation. You will not need to prepare gold per the town's plots, but you must still place a banner outside of the town in order to begin the siege. If the defending nation succeeds, the town's revolt timer is reset.
+A Revolt Siege occurs when a town revolts against its occupier. This happens when a town wants to free itself from occupation. You will not need to prepare gold per the town's plots, but you must still place a banner outside of the town in order to begin the siege. If the defending nation succeeds, the town's revolt timer is reset.
 
 ## Peaceful Towns
 This is a work-in-progress to assure that it is a balanced and fair mechanic. Towns will be linked to a nation capital that is not peaceful, and the capture of which will lead to the capture of the entire nation, including peaceful towns.
