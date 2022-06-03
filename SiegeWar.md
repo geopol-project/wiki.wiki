@@ -49,7 +49,6 @@ After the siege is won, a king or general can place a colored banner in the wild
 ## Tips
 **Fortify towns** - Walls are important. During sieges they help stop enemies from infiltrating towns and killing residents.
 **Assign combat ranks** - Find residents who can be trusted to fight for your town or nation, and assign them military ranks.
-**Watch your town bank balance** - As a mayor, keep enough money in the bank for sieges. If a town is pillaged or plundered of all its gold by a siege attacker, the town will be destroyed, entering a ruined state for 3 days with all perms enabled. After 1 day it can be reclaimed by any resident, otherwise it will be deleted.
 **Make friends & allies** - Diplomacy is critical. As a mayor, diplomacy can be the difference between your town remaining independant, within a friendly nation, or occupied by an expansionistic empire. As a king, diplomacy can be the difference between your nation succeeding, and its annihilation.
 **Do not remove guards while they are near sieges** - As an under-siege mayor, if one of your guards (online or offline) is near the siege banner, ensure they do not get removed as a battle participant (e.g. deranked). If this happens, a siege-point penalty will be applied.
 **Do not remove soldiers while they are near sieges** - As an attacking/defending king, if one of your soldiers (online or offline) is near a siege banner, ensure they do not get removed as a battle participant (e.g. deranked). If this happens, a siege-point penalty will be applied.
