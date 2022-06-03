@@ -1,5 +1,5 @@
 ## Start a Siege
-To start a siege as a nation, place a colored banner close to the town you want to siege. You will need 10 gold per plot that the defending town owns and also a General or King rank to initiate the siege. The siege winner will receive this money back. A nation may only have one siege active at a time. Starting a siege will also mean that pvp will be enabled in that town.
+To start a siege as a nation, place a colored banner close to the town you want to siege. You will need 1 gold per plot that the defending town owns and also a General or King rank to initiate the siege. The siege winner will receive this money back. A nation may only have one siege active at a time. Starting a siege will also mean that pvp will be enabled in that town.
 
 ### Conquest Siege
 A Conquest Siege occurs when a nation attacks an unoccupied town. This happens when a nation wants to expand by conquest. If the attacking nation succeeds, it may annex the town.
