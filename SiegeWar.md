@@ -48,11 +48,17 @@ After the siege is won, a king or general can place a colored banner in the wild
 
 ## Tips
 **Fortify towns** - Walls are important. During sieges they help stop enemies from infiltrating towns and killing residents.
+
 **Assign combat ranks** - Find residents who can be trusted to fight for your town or nation, and assign them military ranks.
+
 **Make friends & allies** - Diplomacy is critical. As a mayor, diplomacy can be the difference between your town remaining independant, within a friendly nation, or occupied by an expansionistic empire. As a king, diplomacy can be the difference between your nation succeeding, and its annihilation.
+
 **Do not remove guards while they are near sieges** - As an under-siege mayor, if one of your guards (online or offline) is near the siege banner, ensure they do not get removed as a battle participant (e.g. deranked). If this happens, a siege-point penalty will be applied.
+
 **Do not remove soldiers while they are near sieges** - As an attacking/defending king, if one of your soldiers (online or offline) is near a siege banner, ensure they do not get removed as a battle participant (e.g. deranked). If this happens, a siege-point penalty will be applied.
+
 **Make a plan B (Mayor)** - As mayor, defeat in battle is rarely a cause for abandoning your town. Your town may be temporarily occupied, but your buildings, items, and townspeople are the same and still need your wise leadership to prosper.
+
 **Make a plan B (King)** - As king, defeat in battle is sometimes only a temporary setback. If a town has fallen to the enemy, rally your soldiers to defend your remaining towns. If your capital is about to fall, evacuate to a (new or existing) loyal town and declare it the capital (king will change).
 
 Thanks to Goosius & LlmD
