@@ -14,3 +14,7 @@ Shift and break a tree with an iron axe or above. This takes up a *lot* of durab
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-22-1564244651.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-11-1564244648.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-16-59-1564244646.png)
+![](https://static.planetminecraft.com/files/image/minecraft/data-pack/2021/264/14305144-stonecutter_l.webp)
+![](https://static.planetminecraft.com/files/image/minecraft/data-pack/2021/264/14294999-furnaces_l.webp)
+![](https://i.imgur.com/WlzTHHL.png)
+
