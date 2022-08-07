@@ -14,5 +14,4 @@ Shift and break a tree with an iron axe or above. This takes up a *lot* of durab
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-22-1564244651.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-17-11-1564244648.png)
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/1930/2019-07-27-12-16-59-1564244646.png)
-One sandstone is one sand
 
